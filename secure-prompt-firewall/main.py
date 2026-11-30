@@ -26,15 +26,3 @@ while True:
     result = scan_prompt(user_input)
     print(result)
     print()
-
-# INTERACTIVE MODE
-
-# 1. Print "Type 'quit' to exit"
-
-# 2. Start a while True loop
-
-# 3. Inside the loop, ask for input with: input("Enter prompt: ")
-
-# 4. If the input lowercased is "quit", break the loop
-
-# 5. Call scan_prompt on the input and print the result
